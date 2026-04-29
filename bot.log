@@ -1,0 +1,6 @@
+WARNING:discord.client:PyNaCl is not installed, voice will NOT be supported
+WARNING:discord.client:davey is not installed, voice will NOT be supported
+[2026-04-28 20:29:14] [INFO    ] discord.client: logging in using static token
+INFO:discord.client:logging in using static token
+[2026-04-28 20:29:15] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 144be2aa46896b1cad03c38d39604332).
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 144be2aa46896b1cad03c38d39604332).
